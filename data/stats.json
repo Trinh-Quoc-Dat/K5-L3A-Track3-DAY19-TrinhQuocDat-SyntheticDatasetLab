@@ -1,0 +1,14 @@
+{
+  "attempts": 49,
+  "verifier_pass": 41,
+  "accepted_after_dedupe": 38,
+  "rejected": 11,
+  "reject_reasons": {
+    "duplicate_solution": 3,
+    "invalid_json": 1,
+    "missing_job": 2,
+    "precedence": 3,
+    "time_window": 2
+  },
+  "tasks_with_both": 7
+}
